@@ -25,5 +25,6 @@ ${spring-boot.formatted-version}：格式化后的${spring-boot.version}版本�
 如果让我们手工的来编辑这些字符画，显然是一件非常困难的差事。所以，我们可以借助下面这些工具，轻松地根据文字或图片来生成用于Banner输出的字符画。
 
 http://patorjk.com/software/taag
+
 http://www.network-science.de/ascii/
 http://www.degraeve.com/img2txt.php
