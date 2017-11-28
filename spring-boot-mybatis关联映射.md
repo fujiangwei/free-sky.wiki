@@ -1,4 +1,5 @@
 转自：https://www.cnblogs.com/free-java/p/7532375.html
+
 一对多
 查询type表的某一条数据，并且要同时查出所有typeid与之配置的user，最终要得到一个以下类型的Type对象
 public class Type {
